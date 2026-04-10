@@ -1,5 +1,11 @@
 # 📊 Dashboard des ventes (Streamlit)
 
+## 🌐 Accès au dashboard
+
+https://dashboard-ventes-app-ats6ajoddznmxp8it7cuoc.streamlit.app/
+
+--- 
+
 ## 🎯 Objectif
 Créer un dashboard interactif permettant d’analyser des données de ventes e-commerce en temps réel.
 
